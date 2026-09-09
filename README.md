@@ -1,0 +1,24 @@
+# MOOC STM32L4 training
+
+WARNING  : 
+    This material has been created in 2019 and is delivered as it is.
+
+## MOOC purpose 
+
+This MOOC provides an in-depth peripheral-by-peripheral guide of the ultra-low-power STM32L4 MCUs. Each part consist of two elements: the theory behind the given peripheral and a practical hands-on session. 
+
+
+## Prerequisites
+-  STM32L476 Discovery kit (32L476GDISCOVERY) is required for the hands-on exercises included in the course.
+- USB Type-A to Micro-B USB cable
+- USB Type-A to Mini-B USB cable
+- Multimeter with current range below 1µA
+- Laptop PC running Windows® 7, 8 or 10 with administrator rights and the following software installed:
+    - current version of SW4STM32 toolchain
+    - current version of STM32CubeMX application with STM32L4 Cube library
+    - current version of STM32 STLink Utility application with STLink Driver
+
+
+## MOOC link 
+https://www.youtube.com/playlist?list=PLnMKNibPkDnEEvQWrDqVuu1w_iQ214GXi
+
